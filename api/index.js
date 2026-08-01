@@ -1,3 +1,10 @@
+
+
+// Add this right before app.listen(...) or export default app
+app.get('/', (req, res) => {
+  res.json({ message: "API is working properly!" });
+});
+
 import express from "express";
 import cors from "cors";
 import db, { initDb } from "../db.js";
